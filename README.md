@@ -1,1 +1,1 @@
-# mythic-scripts
+# Scripts de MythicOS
